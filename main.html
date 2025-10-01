@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <div class="mainPage">
+        <header class="topView">
+            <p class="nameTxt">LEE SU BIN</p>
+            <div class="categoryView">
+                <div class="categoryBtn">소개</div>
+                <div class="categoryBtn">기술</div>
+                <div class="categoryBtn">경력</div>
+                <div class="categoryBtn">프로젝트</div>
+            </div>
+        </header>
+        
+        <div id="intro" class="profileView">
+            <img class="lsbImg" src="img/lsb.jpg">
+            <p class="profileTxt">안녕하세요,<br>프론트엔드 개발자<br> <span style="color: #2563eb; font-weight: bold;">이수빈</span>입니다.</p>
+        </div>
+
+        <!-- 기술 -->
+        <div id="skills" class="skill">
+            <p class="titleTxt" style="margin-bottom: 30px; ">기술 스택 및 도구</p>
+            <div class="skillView">
+                <div class="skillBox">
+                    <img class="skillImg" src="img/js.png">
+                    <p>JAVASCRIPT</p>
+                </div>
+                <div class="skillBox">
+                    <img class="skillImg" src="img/html.png">
+                    <p>HTML</p>
+                </div>
+                <div class="skillBox">
+                    <img class="skillImg" src="img/css.png">
+                    <p>CSS</p>
+                </div>
+                <div class="skillBox">
+                    <img class="skillImg" src="img/jq.png">
+                    <p>JQuery</p>
+                </div>
+                <div class="skillBox">
+                    <img class="skillImg" src="img/react.png">
+                    <p>REACT</p>
+                </div>
+                <div class="skillBox">
+                    <img class="skillImg" src="img/tailwind.png">
+                    <p>Tailwind</p>
+                </div>
+                <div class="skillBox">
+                    <img class="skillImg" src="img/svn.png">
+                    <p>SVN</p>
+                </div>
+            </div>
+        </div>
+
+        <!--경력  -->
+        <div id="career" class = "career">
+            <p class="titleTxt">경력 사항</p>
+            <p style="text-align: center; font-size: 30px; color: #64748b;">여러 사람들과의 협력을 통해 업무 능력을 향상시켰습니다.</p>
+            <div style="display: flex; width: 530px; margin: 70px auto 0 auto;;">
+                <p style="margin-right: 10px;">＊ 2021.09 ~ 2024.07</p>
+                <div>
+                    <p>
+                        (주)잇핀 - SI개발<br><br>
+                        참여 프로젝트<br>
+                        - 신영증권 ODS 프로젝트 (2022.11 ~ 2024.07)
+                    </p>
+                    <!-- 상세보기 클릭 시 팝업 생성 -->
+                    <p class="openPopup1" style="font-weight: bold; color: #fbbf24; cursor: pointer; margin: 3px 0px 12px 0px;">>상세보기</p>
+                    
+                    <p>- 신영증권 MTS 프로젝트 (2021.11 ~ 2022.10)</p>
+                    <p class="openPopup2" style="font-weight: bold; color: #fbbf24; cursor: pointer; margin-top: 3px;">>상세보기</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 프로젝트 -->
+        <div>
+            <p class="titleTxt">프로젝트</p>
+            <div id="project"  class="projectView">
+                <div class="projectBox">
+                    <div class="cursorOn">
+                        <p>접속 사이트</p>
+                        <a href="https://dltnqls774.github.io/music_archive/" target="_blank" style="color: white; text-decoration: underline;">
+                            https://dltnqls774.github.io/music_archive/
+                        </a>
+                        <br/>
+                        <p>깃허브</p>
+                        <a href="https://github.com/dltnqls774/music_archive" target="_blank" style="color: white; text-decoration: underline;">
+                            https://github.com/dltnqls774/music_archive
+                        </a>
+                    </div>
+                    <img class="projectImg" src="img/project1.png">
+                    <p class="projectName">앨범 등록,조회 홈페이지</p>
+                    <p class="projectTxt">리액트를 사용하여 만든 홈페이지로 구글 ID를 통한 로그인, 앨범 등록 화면, 앨범 조회 화면, 앨범 클릭 시 상세조회 화면, 장바구니 화면이 구현되어 있습니다.</p>
+                </div>
+                <div class="projectBox">
+                    <div class="cursorOn">
+                        <p>접속 사이트</p>
+                        <a href="https://strong-bunny-3284ff.netlify.app/" target="_blank" style="color: white; text-decoration: underline;">
+                            https://strong-bunny-3284ff.netlify.app/
+                        </a>
+                        <br/>
+                        <p>깃허브</p>
+                        <a href="https://github.com/dltnqls774/baskin-robbins" target="_blank" style="color: white; text-decoration: underline;">
+                            https://github.com/dltnqls774/baskin-robbins
+                        </a>
+                    </div>
+                    <img class="projectImg" src="img/BR.png">
+                    <p class="projectName">배스킨라빈스 홈페이지</p>
+                    <p class="projectTxt">리액트를 사용하여 배스킨라빈스 홈페이지를 클론코딩한 화면입니다.</p>
+                </div>
+                <div class="projectBox">
+                    <div class="cursorOn">
+                        <p>접속 사이트</p>
+                        <a href="https://dltnqls774.github.io/music_archive/" target="_blank" style="color: white; text-decoration: underline;">
+                            https://dltnqls774.github.io/music_archive/
+                        </a>
+                        <br/>
+                        <p>깃허브</p>
+                        <a href="https://github.com/dltnqls774/music_archive" target="_blank" style="color: white; text-decoration: underline;">
+                            https://github.com/dltnqls774/music_archive
+                        </a>
+                    </div>
+                    <img class="projectImg" src="img/portfolio.png">
+                    <p class="projectName">포트폴리오</p>
+                    <p class="projectTxt"></p>
+                </div>
+            </div>
+            
+        </div>
+    </div>    
+</body>
+</html>
